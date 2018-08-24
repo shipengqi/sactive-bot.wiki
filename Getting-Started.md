@@ -1,5 +1,3 @@
-# Getting Started
-
 ## create a bot
 ```bash
 sbot create
