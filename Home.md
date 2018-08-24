@@ -100,6 +100,6 @@ yarn global add sactive-bot
   - [hubot-matteruser](https://www.npmjs.com/package/hubot-matteruser)
   - [API doc](https://api.mattermost.com/)
 - Slack Adapter
-  - https://github.com/slackapi/hubot-slack
+  - [hubot-slack](https://github.com/slackapi/hubot-slack)
 - Microsoft teams Adapter
   - [TeamsAPI](https://github.com/howdyai/botkit/blob/master/lib/TeamsAPI.js)
