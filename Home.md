@@ -24,11 +24,11 @@
 
 **Create a Mattermost bot:**
 <div align="center">
-  <img alt="Create a Mattermost bot" src="/docs/img/sbot_demo.gif" width="60%">
+  <img alt="Create a Mattermost bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/sbot_demo.gif" width="60%">
 </div>
 
 
 **Chat with bot:**
 <div align="center">
-  <img alt="Chat with bot" src="/docs/img/chat_bot_demo.gif" width="60%">
+  <img alt="Chat with bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/chat_bot_demo.gif" width="60%">
 </div>
