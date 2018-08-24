@@ -7,16 +7,8 @@
 </h4>
 
 <p align="center">
-  <a href="https://travis-ci.com/klauscfhq/taskbook">
-    <img alt="Build Status" src="https://travis-ci.com/klauscfhq/taskbook.svg?branch=master">
-  </a>
-  <a href="https://travis-ci.com/klauscfhq/taskbook">
-    <img alt="Build Status" src="https://travis-ci.com/klauscfhq/taskbook.svg?branch=master">
-  </a>
-  <a href="https://travis-ci.com/klauscfhq/taskbook">
-    <img alt="Build Status" src="https://travis-ci.com/klauscfhq/taskbook.svg?branch=master">
-  </a>
-  <a href="https://travis-ci.com/klauscfhq/taskbook">
-    <img alt="Build Status" src="https://travis-ci.com/klauscfhq/taskbook.svg?branch=master">
-  </a>      
+  [![Build status][travis-image]][travis-url]
+  [![NPM version][npm-image]][npm-url]
+  [![NPM Download][npm-download]][npm-url]
+  [![License][license-image]][license-url]
 </p>
