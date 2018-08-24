@@ -23,16 +23,16 @@
 
 <p align="center">
  Create a Mattermost bot:
-</p> 
+</p>
 <div align="center">
-  <img alt="Create a Mattermost bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/sbot_demo.gif" width="60%">
+  <img alt="Create a Mattermost bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/sbot_demo.gif" width="65%">
 </div>
 
 <p align="center">
  Chat with bot:
-</p> 
+</p>
 <div align="center">
-  <img alt="Chat with bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/chat_bot_demo.gif" width="60%">
+  <img alt="Chat with bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/chat_bot_demo.gif" width="65%">
 </div>
 
 
