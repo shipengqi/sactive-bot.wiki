@@ -85,21 +85,21 @@ yarn global add sactive-bot
 - [External Adatper](docs/external_adapter.md)
 
 ## TODO
-- unit test
-- command authentication
-- bot server authentication
-- crypto all sensitive information
-- render card
-- docker version, kubernetes yaml file
-- wechat
-  - http://www.blogjava.net/yongboy/archive/2015/11/05/410636.html
-  - https://github.com/Urinx/WeixinBot
-  - http://www.tanhao.me/talk/1466.html/
+- Unit Test
+- Command authentication
+- Bot server authentication
+- Crypto all sensitive information
+- Render card
+- Docker version, kubernetes yaml file
+- Wechat Adapter
+  - [WeChat Protocol](http://www.blogjava.net/yongboy/archive/2015/11/05/410636.html)
+  - [WeixinBot](https://github.com/Urinx/WeixinBot)
+  - [WeChat communication process](http://www.tanhao.me/talk/1466.html/)
   - QRCode terminal
-- mattermost
-  - https://www.npmjs.com/package/hubot-matteruser
-  - https://api.mattermost.com/
-- slack
+- Mattermost Adapter
+  - [hubot-matteruser](https://www.npmjs.com/package/hubot-matteruser)
+  - [API doc](https://api.mattermost.com/)
+- Slack Adapter
   - https://github.com/slackapi/hubot-slack
-- msteams
-  - https://github.com/howdyai/botkit/blob/master/lib/TeamsAPI.js
+- Microsoft teams Adapter
+  - [TeamsAPI](https://github.com/howdyai/botkit/blob/master/lib/TeamsAPI.js)
