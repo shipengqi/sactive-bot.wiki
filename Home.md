@@ -21,14 +21,85 @@
   </a>
 </p>
 
-
-**Create a Mattermost bot:**
+<p align="center">
+ Create a Mattermost bot:
+</p> 
 <div align="center">
   <img alt="Create a Mattermost bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/sbot_demo.gif" width="60%">
 </div>
 
-
-**Chat with bot:**
+<p align="center">
+ Chat with bot:
+</p> 
 <div align="center">
   <img alt="Chat with bot" src="https://github.com/shipengqi/sactive-bot/blob/master/docs/img/chat_bot_demo.gif" width="60%">
 </div>
+
+
+## Requirements
+- `NodeJs` version `v7.9+`
+
+## Installation
+### Clone source code form GitHub
+```bash
+# clone
+git clone git@github.com:shipengqi/sactive-bot.git
+
+# install dependencies
+cd sactive-bot
+yarn install
+
+# link
+npm link
+```
+
+### NPM ot Yarn
+```bash
+npm install sactive-bot -g
+
+# or
+yarn global add sactive-bot
+```
+
+## Features
+- WeChat Bot
+- Slack Bot
+- Mattermost Bot
+- Microsoft Teams Bot
+- Support create conversation for bot
+- Misspelling
+- Help for bot
+- Conversation Manager
+- Command API call
+- Support integrate your own adatper
+
+## Documentations
+- [Getting Started](docs/getting_started.md)
+- [Create a WeChat Bot](docs/wechat_bot.md)
+- [Create a Slack Bot](docs/slack_bot.md)
+- [Create a Mattermost Bot](docs/mattermost_bot.md)
+- [Create a Microsoft Teams bot Bot](docs/msteams_bot.md)
+- [Writing your scripts](docs/scripts.md)
+- [Command receiver](docs/command_receiver.md)
+- [Conversation Guide](docs/conversation_guide.md)
+- [External Adatper](docs/external_adapter.md)
+
+## TODO
+- unit test
+- command authentication
+- bot server authentication
+- crypto all sensitive information
+- render card
+- docker version, kubernetes yaml file
+- wechat
+  - http://www.blogjava.net/yongboy/archive/2015/11/05/410636.html
+  - https://github.com/Urinx/WeixinBot
+  - http://www.tanhao.me/talk/1466.html/
+  - QRCode terminal
+- mattermost
+  - https://www.npmjs.com/package/hubot-matteruser
+  - https://api.mattermost.com/
+- slack
+  - https://github.com/slackapi/hubot-slack
+- msteams
+  - https://github.com/howdyai/botkit/blob/master/lib/TeamsAPI.js
